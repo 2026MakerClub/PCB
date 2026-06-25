@@ -1,0 +1,24 @@
+** Drc report for pcb_v3.kicad_pcb **
+** Created on 2026-06-19T12:13:03 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[lib_footprint_mismatch]: Footprint 'OPTO_TCRT5000' does not match copy in library 'TCRT5000'
+    Local override; warning
+    @(133.8000 mm, 59.6000 mm): Footprint U4
+[lib_footprint_mismatch]: Footprint '16to8mux' does not match copy in library '16to8mux-breakout'
+    Local override; warning
+    @(115.1600 mm, 125.2400 mm): Footprint MUX1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
